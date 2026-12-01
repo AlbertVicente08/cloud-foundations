@@ -1,4 +1,4 @@
-# Git v2
+# Git v1
 
 ## Commands I use
 
